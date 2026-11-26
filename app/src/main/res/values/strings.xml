@@ -10,4 +10,6 @@
     <string name="back">back</string>
     <string name="btn_submit">Submit</string>
     <string name="required_field">required_field</string>
+    <string name="update">Edit</string>
+    <string name="delete">Hapus</string>
 </resources>
